@@ -1,0 +1,14 @@
+# Ignore specific files
+secrets.txt
+Complete Assignment.docx
+
+# Ignore all files with certain extensions
+*.env
+*.pem
+*.key
+*.log
+*.doc
+*.docx
+
+# Ignore an entire folder
+private_notes/
